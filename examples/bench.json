@@ -1,0 +1,7 @@
+{
+  "_source": "Example rates from a published Ascertia ADSS + Thales HSM test (blog.ascertia.com, 2025). Measure your own HSM, firmware and partition before relying on any number.",
+  "ecdsa-p256": 1572,
+  "ml-dsa-44": 93,
+  "ml-dsa-65": 56,
+  "ml-dsa-87": 44
+}

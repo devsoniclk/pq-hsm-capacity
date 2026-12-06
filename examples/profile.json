@@ -1,0 +1,15 @@
+{
+  "_note": "Illustrative workload. Replace with your own peak rates.",
+  "growth": 0.15,
+  "workloads": [
+    {"name": "issuing-ca", "peak_per_s": 40, "keys": 20},
+    {"name": "code-signing", "peak_per_s": 5, "keys": 200},
+    {"name": "ocsp", "peak_per_s": 120, "keys": 10}
+  ],
+  "phases": [
+    {"name": "today", "years": 0, "mix": {"ecdsa-p256": 1.0}},
+    {"name": "hybrid pilot", "years": 1, "mix": {"ecdsa-p256": 0.8, "ecdsa-p256+ml-dsa-65": 0.2}},
+    {"name": "hybrid default", "years": 2, "mix": {"ecdsa-p256+ml-dsa-65": 1.0}},
+    {"name": "pq only", "years": 4, "mix": {"ml-dsa-65": 1.0}}
+  ]
+}

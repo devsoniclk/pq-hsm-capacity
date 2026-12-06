@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pq-hsm-capacity"
+version = "0.1.0"
+description = "How many HSMs does your post-quantum migration need? Queueing-based capacity, latency and redundancy planning for ML-DSA, SLH-DSA and hybrid signing."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+pq-hsm-capacity = "pq_hsm_capacity.cli:main"
+
+[tool.setuptools]
+packages = ["pq_hsm_capacity"]
