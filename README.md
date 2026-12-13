@@ -15,6 +15,12 @@ pq-hsm-capacity profile.json --bench my-bench.json --latency-ms 20 --pct 0.999 -
 
 **Measure your own HSM.** The example benchmark is from one published vendor test (blog.ascertia.com) and will not match your hardware, firmware or partitioning.
 
+## Install
+
+```bash
+pip install "git+https://github.com/devsoniclk/pq-hsm-capacity.git"
+```
+
 ## Limits
 
 Poisson arrivals and exponential service times; bursty traffic needs more headroom. Key storage is a rough estimate.
